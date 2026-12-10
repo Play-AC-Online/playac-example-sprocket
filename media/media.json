@@ -1,0 +1,25 @@
+{
+  "stills": [
+    {
+      "file": "sprocket.webp",
+      "caption": "Sprocket in town: his own model of tin blocks, a square face and brass hands and feet, bound to the cat's skeleton."
+    },
+    {
+      "file": "walk.webp",
+      "caption": "He walks the town with the cat's own walk, his blocky arms and legs moving with the rig's joints."
+    },
+    {
+      "file": "hello.webp",
+      "caption": "Meeting him for the first time: the game's lazy lines, with his name and catchphrase \"clank\" from villagers.json."
+    },
+    {
+      "file": "ears.webp",
+      "caption": "A line of his own from talk.json, which comes up when he chats about nothing in particular."
+    }
+  ],
+  "film": {
+    "file": "film.mp4",
+    "poster": "film.webp",
+    "caption": "A walk up to Sprocket by his house and a first talk: he asks if you have met, says \"clank\" and gives his name."
+  }
+}
